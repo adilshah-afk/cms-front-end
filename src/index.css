@@ -1,0 +1,231 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap");
+@import "tailwindcss";
+
+:root {
+  --color: #008b17;
+}
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+.navbar {
+  /* box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); */
+  padding: 20px 20px;
+}
+
+.nav-inner-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.nav-inner-container h3 {
+  font-size: 24px;
+  color: var(--color);
+}
+
+.nav-inner-container ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-inner-container ul li a {
+  text-decoration: none;
+  color: #333;
+}
+
+.nav-inner-container ul li a:hover {
+  color: var(--color);
+}
+
+.btn {
+  background-color: var(--color);
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  text-decoration: none;
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 85vh;
+  text-align: center;
+  background-color: #f4f4f4;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.card {
+  /* background-color: white; */
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px;
+  width: 600px;
+}
+
+.main-title {
+  font-size: 36px;
+  color: var(--color);
+  margin-bottom: 20px;
+  line-height: 1.3;
+}
+
+.main-description {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+/* +============================================== */
+/* +====================== About us =================== */
+/* +============================================== */
+
+.about-us {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 5rem 0;
+}
+
+.about-us .about-title {
+  font-size: 3rem;
+  color: var(--color);
+}
+
+.card-section {
+  display: flex;
+  /* height: 85vh; */
+  background-color: #f4f4f4;
+}
+
+.card-section .boxes {
+  flex: 1;
+  margin-top: 40px;
+}
+
+.card-section .boxes .box {
+  border-bottom: 1px solid #a7a7a7;
+  padding: 10px 0;
+}
+
+.card-section .boxes .box:last-child {
+  border: none;
+}
+
+.card-section .boxes .box-title {
+  color: var(--color);
+}
+
+.card-section .boxes .box-description {
+  font-size: 14px;
+}
+
+.card-section .about-image {
+  flex: 1;
+  width: 350px;
+  height: 400px;
+  margin: 30px;
+  border-radius: 10px;
+}
+
+.card-section .about-description {
+  flex: 2;
+  margin-top: 5rem;
+  font-size: 16px;
+}
+
+.insight {
+  color: #fff;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("./images/hero.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* ============================================= */
+/* ================== Our Service =================== */
+/* ============================================= */
+
+.our-services {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.our-services .services-title {
+  color: var(--color);
+  font-size: 3rem;
+  text-align: center;
+  margin: 20px 0;
+}
+
+.our-services .services-description {
+  text-align: center;
+  padding: 5px;
+  font-size: 19px;
+}
+.services-boxes {
+  margin-left: 30px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin: 30px 0;
+}
+
+.boxes-rapper {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.services-boxes .service-box {
+  width: 500px;
+  margin: 10px;
+  background-color: var(--color);
+  padding: 50px;
+  border-radius: 10px;
+}
+
+.services-boxes .service-box p,
+.services-boxes .service-box h2 {
+  color: #fff;
+}
+
+.services-boxes .service-box ion-icon {
+  font-size: 30px;
+  background-color: #ffffff;
+  color: var(--color);
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 50%;
+}
+
+.footer {
+  background-color: #333;
+  color: #fff;
+}
+
+.small-text {
+  font-size: 14px;
+  color: var(--color);
+}
+
+.contact-form input,
+.contact-form textarea {
+  display: block;
+}
+
+.location {
+  background: var(--color);
+  color: #f4f4f4;
+}
